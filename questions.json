@@ -1,0 +1,1682 @@
+﻿[
+    {
+        "id":  1,
+        "question":  "A company is moving from a self-managed datacenter to AWS. Which of the following is a benefit of the AWS Cloud (in AWS\u0027s own framing)?",
+        "options":  {
+                        "A":  "Trade variable expense for fixed expense",
+                        "B":  "Stop guessing capacity",
+                        "C":  "Slower deployment cycles",
+                        "D":  "Pay only for hardware purchased upfront"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "AWS lists \u0027stop guessing capacity\u0027 as one of the six core cloud benefits. (A) is reversed - cloud trades FIXED for VARIABLE, not the other way around."
+    },
+    {
+        "id":  2,
+        "question":  "Which AWS benefit BEST describes the ability to deploy an application to multiple AWS Regions worldwide quickly?",
+        "options":  {
+                        "A":  "Trade fixed expense for variable expense",
+                        "B":  "Stop guessing capacity",
+                        "C":  "Go global in minutes",
+                        "D":  "Massive economies of scale"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "\u0027Go global in minutes\u0027 is the AWS framing for fast multi-region deployment using the global infrastructure."
+    },
+    {
+        "id":  3,
+        "question":  "Which is an example of high availability in the AWS Cloud?",
+        "options":  {
+                        "A":  "Running an application in a single AZ",
+                        "B":  "Storing data only on local instance store",
+                        "C":  "Distributing an application across multiple AZs in a Region",
+                        "D":  "Using a single EC2 with no backups"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "High availability comes from spreading workloads across multiple Availability Zones - physically separate datacenters within a Region."
+    },
+    {
+        "id":  4,
+        "question":  "How many pillars does the AWS Well-Architected Framework have?",
+        "options":  {
+                        "A":  "4",
+                        "B":  "5",
+                        "C":  "6",
+                        "D":  "7"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Six pillars: Operational Excellence, Security, Reliability, Performance Efficiency, Cost Optimization, and Sustainability (added in 2021)."
+    },
+    {
+        "id":  5,
+        "question":  "Which Well-Architected pillar focuses on minimising the environmental impact of running cloud workloads?",
+        "options":  {
+                        "A":  "Cost Optimization",
+                        "B":  "Operational Excellence",
+                        "C":  "Reliability",
+                        "D":  "Sustainability"
+                    },
+        "correctAnswer":  [
+                              "D"
+                          ],
+        "explanation":  "Sustainability is the 6th pillar, added in 2021, focused on minimising environmental impact of workloads (energy, embodied carbon, etc.)."
+    },
+    {
+        "id":  6,
+        "question":  "Which Well-Architected pillar covers the ability to recover from infrastructure or service failures?",
+        "options":  {
+                        "A":  "Performance Efficiency",
+                        "B":  "Reliability",
+                        "C":  "Operational Excellence",
+                        "D":  "Security"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Reliability covers the ability to recover from disruptions and dynamically acquire computing resources to meet demand. Performance Efficiency is about using resources efficiently, not recovery."
+    },
+    {
+        "id":  7,
+        "question":  "AWS pricing follows which fundamental principle?",
+        "options":  {
+                        "A":  "Pay an annual fixed fee regardless of usage",
+                        "B":  "Pay only for what you use",
+                        "C":  "Pay per AWS account user",
+                        "D":  "Pay only when there is an outage"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "AWS uses consumption-based (\u0027pay-as-you-go\u0027) pricing. You pay only for resources you actually consume - no upfront commitments required for most services."
+    },
+    {
+        "id":  8,
+        "question":  "Which of the following does AWS list as a benefit of the cloud?",
+        "options":  {
+                        "A":  "Trade fixed expense for variable expense",
+                        "B":  "Higher upfront capital costs",
+                        "C":  "Slower scaling",
+                        "D":  "Mandatory dedicated hardware"
+                    },
+        "correctAnswer":  [
+                              "A"
+                          ],
+        "explanation":  "Trading fixed (CapEx) for variable (OpEx) expense is the first of AWS\u0027s six core cloud benefits."
+    },
+    {
+        "id":  9,
+        "question":  "The AWS Cloud Adoption Framework (AWS CAF) consists of how many perspectives?",
+        "options":  {
+                        "A":  "4",
+                        "B":  "5",
+                        "C":  "6",
+                        "D":  "7"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Six perspectives: Business, People, Governance, Platform, Security, Operations. These help organisations plan their cloud adoption journey."
+    },
+    {
+        "id":  10,
+        "question":  "A company wants to move its application to AWS by lifting and shifting EC2-suitable workloads with minimal changes. Which migration strategy does this describe?",
+        "options":  {
+                        "A":  "Refactor",
+                        "B":  "Rehost",
+                        "C":  "Repurchase",
+                        "D":  "Retire"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Rehost = lift-and-shift, minimal changes. Refactor = redesign for cloud-native (most expensive). Repurchase = move to SaaS. Retire = decommission."
+    },
+    {
+        "id":  11,
+        "question":  "A company wants to migrate 100 TB of data from its datacenter to AWS, but its WAN bandwidth is limited. Which AWS service is BEST?",
+        "options":  {
+                        "A":  "AWS Lambda",
+                        "B":  "AWS Snowball Edge",
+                        "C":  "AWS Direct Connect",
+                        "D":  "Amazon S3 Transfer Acceleration"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Snowball Edge is a physical appliance shipped to/from AWS for offline TB-PB data transfer - ideal when network bandwidth is limited. S3 Transfer Acceleration is online (still uses bandwidth)."
+    },
+    {
+        "id":  12,
+        "question":  "What is the primary benefit of cloud automation in AWS (e.g. via AWS CloudFormation)?",
+        "options":  {
+                        "A":  "Eliminating the need to pay for any AWS services",
+                        "B":  "Provisioning + configuration as repeatable code, reducing manual error and improving speed",
+                        "C":  "Removing the need for security",
+                        "D":  "Only available with Enterprise Support"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Automation via CloudFormation lets teams provision + configure infra as repeatable code - faster, more consistent, less error-prone."
+    },
+    {
+        "id":  13,
+        "question":  "Which of the following is an example of a managed AWS service (where AWS manages the underlying infrastructure)?",
+        "options":  {
+                        "A":  "Amazon EC2",
+                        "B":  "An on-prem MySQL server",
+                        "C":  "Amazon RDS",
+                        "D":  "An on-prem Linux box running PostgreSQL"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Amazon RDS is a managed relational DB - AWS manages OS patching, backups, replication. EC2 is IaaS (you manage the OS)."
+    },
+    {
+        "id":  14,
+        "question":  "Which describes \u0027right-sizing\u0027 in cloud cost optimisation?",
+        "options":  {
+                        "A":  "Buying the largest instance available to be safe",
+                        "B":  "Matching the instance type and size to the actual workload requirements to minimise waste",
+                        "C":  "Always using Spot Instances",
+                        "D":  "Always using the cheapest region regardless of latency"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Right-sizing = matching resources to actual need. Oversizing wastes money; undersizing degrades performance."
+    },
+    {
+        "id":  15,
+        "question":  "Which AWS pricing concept refers to re-using your existing software licences (e.g. Windows Server, SQL Server) on AWS to reduce cost?",
+        "options":  {
+                        "A":  "Reserved Instances",
+                        "B":  "Spot Instances",
+                        "C":  "Bring Your Own License (BYOL)",
+                        "D":  "On-Demand"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "BYOL = Bring Your Own License - re-use existing on-prem licences in AWS. Saves licensing cost. Not every service supports BYOL - common ones include Windows Server, SQL Server, Oracle DB."
+    },
+    {
+        "id":  16,
+        "question":  "Under the AWS shared responsibility model, who is responsible for patching the GUEST OPERATING SYSTEM of an Amazon EC2 instance?",
+        "options":  {
+                        "A":  "AWS",
+                        "B":  "The customer",
+                        "C":  "Both equally",
+                        "D":  "Neither"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "EC2 is IaaS - the customer manages the guest OS, including patching, security configuration, and applications. AWS manages the host, hypervisor, and physical infrastructure."
+    },
+    {
+        "id":  17,
+        "question":  "Under the shared responsibility model, who is responsible for patching the database engine of an Amazon RDS instance?",
+        "options":  {
+                        "A":  "The customer",
+                        "B":  "AWS",
+                        "C":  "Both equally",
+                        "D":  "The end user of the application"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Amazon RDS is a managed service - AWS patches the DB engine and underlying OS. The customer manages access, parameters, and data."
+    },
+    {
+        "id":  18,
+        "question":  "Which is ALWAYS the customer\u0027s responsibility regardless of AWS service used?",
+        "options":  {
+                        "A":  "Patching the host hypervisor",
+                        "B":  "Securing the physical datacenter",
+                        "C":  "Customer data and IAM identities",
+                        "D":  "Maintaining the global AWS network backbone"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Customer always owns: data, identities, and access management. AWS always owns: physical hardware, hypervisor, network infrastructure."
+    },
+    {
+        "id":  19,
+        "question":  "Where can a customer DOWNLOAD AWS audit reports such as SOC 2 and ISO 27001?",
+        "options":  {
+                        "A":  "AWS Config",
+                        "B":  "AWS CloudTrail",
+                        "C":  "AWS Artifact",
+                        "D":  "AWS Audit Manager"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "AWS Artifact = portal to download AWS audit reports + agreements (SOC, ISO, PCI, HIPAA BAA, FedRAMP, GDPR DPA). Audit Manager helps customers BUILD their own audits."
+    },
+    {
+        "id":  20,
+        "question":  "What is the difference between AWS Artifact and AWS Audit Manager?",
+        "options":  {
+                        "A":  "They are the same service",
+                        "B":  "Artifact downloads AWS\u0027s audit reports. Audit Manager helps you continuously audit YOUR AWS env against compliance frameworks.",
+                        "C":  "Artifact is for billing reports. Audit Manager is for IAM audits.",
+                        "D":  "Artifact is paid; Audit Manager is free."
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Artifact = AWS\u0027s published reports for download. Audit Manager = continuously assess YOUR environment against frameworks like PCI, HIPAA, GDPR."
+    },
+    {
+        "id":  21,
+        "question":  "Which AWS service provides MANAGED encryption keys for use across many AWS services?",
+        "options":  {
+                        "A":  "AWS KMS",
+                        "B":  "AWS CloudHSM",
+                        "C":  "AWS Secrets Manager",
+                        "D":  "AWS Artifact"
+                    },
+        "correctAnswer":  [
+                              "A"
+                          ],
+        "explanation":  "KMS = managed encryption key service, multi-tenant. CloudHSM = dedicated single-tenant hardware security module for stricter regulatory needs. Secrets Manager = managed secrets (API keys, DB passwords)."
+    },
+    {
+        "id":  22,
+        "question":  "Which AWS service records all API calls in your account for AUDIT purposes (who did what, when, from where)?",
+        "options":  {
+                        "A":  "Amazon CloudWatch",
+                        "B":  "AWS CloudTrail",
+                        "C":  "AWS Config",
+                        "D":  "AWS Trusted Advisor"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "CloudTrail = API audit log. CloudWatch = metrics + logs + alarms. Config = resource configuration history + compliance rules."
+    },
+    {
+        "id":  23,
+        "question":  "Which AWS service tracks the CONFIGURATION HISTORY of resources and evaluates them against compliance rules?",
+        "options":  {
+                        "A":  "AWS CloudTrail",
+                        "B":  "AWS Config",
+                        "C":  "Amazon CloudWatch",
+                        "D":  "Amazon Inspector"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "AWS Config = resource configuration history + compliance rules. CloudTrail = API audit. CloudWatch = performance metrics. Inspector = vulnerability scanning."
+    },
+    {
+        "id":  24,
+        "question":  "Which AWS service collects metrics, logs, and alarms for AWS resources?",
+        "options":  {
+                        "A":  "AWS Config",
+                        "B":  "AWS CloudTrail",
+                        "C":  "Amazon CloudWatch",
+                        "D":  "AWS Audit Manager"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "CloudWatch = metrics + logs + alarms. CloudTrail = API audit. Config = config history. Audit Manager = compliance auditing."
+    },
+    {
+        "id":  25,
+        "question":  "What is the BEST way to grant an EC2 instance permission to read from an Amazon S3 bucket?",
+        "options":  {
+                        "A":  "Embed AWS access keys in the EC2 user data",
+                        "B":  "Attach an IAM role to the EC2 instance",
+                        "C":  "Create an IAM user with admin privileges and share the password with the EC2 instance",
+                        "D":  "Make the S3 bucket public"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Best practice: attach an IAM ROLE to the EC2 instance. Roles provide temporary credentials with no long-term access keys to manage. Never embed keys, never make buckets public for this."
+    },
+    {
+        "id":  26,
+        "question":  "Which is a best practice for the AWS account ROOT user?",
+        "options":  {
+                        "A":  "Use it for all daily operations",
+                        "B":  "Share the credentials with the team",
+                        "C":  "Enable MFA, lock away long-term access keys, and use IAM users for daily work",
+                        "D":  "Disable MFA to make access easier"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Root has unlimited access and cannot be restricted. Best practice: enable MFA, delete root access keys (or store securely), use IAM users / Identity Center for daily work."
+    },
+    {
+        "id":  27,
+        "question":  "Which task can ONLY be performed by the AWS account root user?",
+        "options":  {
+                        "A":  "Launching an EC2 instance",
+                        "B":  "Creating an S3 bucket",
+                        "C":  "Closing the AWS account",
+                        "D":  "Creating an IAM user"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Closing the account is a root-only task. Other root-only tasks: change account settings (email, name), change support plan, restore IAM permissions, change root password/MFA. Daily ops should use IAM users."
+    },
+    {
+        "id":  28,
+        "question":  "What does the principle of least privilege mean?",
+        "options":  {
+                        "A":  "Give every user admin permissions",
+                        "B":  "Give users only the permissions they need to do their job",
+                        "C":  "Disable IAM entirely",
+                        "D":  "Make every IAM user a root account"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Least privilege = grant the minimum permissions required for each task. Reduces blast radius if credentials are compromised."
+    },
+    {
+        "id":  29,
+        "question":  "Which AWS service is the recommended way to manage SSO across multiple AWS accounts in an AWS Organization?",
+        "options":  {
+                        "A":  "IAM users in each account",
+                        "B":  "AWS IAM Identity Center (formerly AWS SSO)",
+                        "C":  "AWS Cognito",
+                        "D":  "AWS Secrets Manager"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "IAM Identity Center (formerly AWS SSO) = central SSO for multi-account Organizations + external apps. Cognito = customer-facing identity for end-users of YOUR apps."
+    },
+    {
+        "id":  30,
+        "question":  "Which AWS service provides identity for END USERS of a public-facing mobile / web application (sign-up, sign-in, social login)?",
+        "options":  {
+                        "A":  "AWS IAM",
+                        "B":  "AWS IAM Identity Center",
+                        "C":  "Amazon Cognito",
+                        "D":  "AWS Directory Service"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Cognito = customer-facing identity for app end-users. IAM = AWS resource access. IAM Identity Center = workforce SSO."
+    },
+    {
+        "id":  31,
+        "question":  "Which AWS service provides DDoS protection?",
+        "options":  {
+                        "A":  "AWS WAF",
+                        "B":  "AWS Shield",
+                        "C":  "Amazon GuardDuty",
+                        "D":  "Amazon Macie"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "AWS Shield = DDoS protection (Standard free, Advanced paid). WAF = layer-7 web app firewall (SQLi, XSS). GuardDuty = threat detection. Macie = sensitive data discovery."
+    },
+    {
+        "id":  32,
+        "question":  "Which AWS service is a layer-7 web application firewall used with CloudFront / ALB / API Gateway?",
+        "options":  {
+                        "A":  "AWS Shield",
+                        "B":  "AWS WAF",
+                        "C":  "AWS Network Firewall",
+                        "D":  "Amazon Inspector"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "AWS WAF filters HTTP/HTTPS at L7 (SQLi, XSS, geo-block, rate-limit). Shield = DDoS at network layer. Network Firewall = managed network firewall for VPCs."
+    },
+    {
+        "id":  33,
+        "question":  "Which AWS service uses CloudTrail, VPC flow logs, and DNS logs to detect malicious activity in your AWS account?",
+        "options":  {
+                        "A":  "Amazon GuardDuty",
+                        "B":  "Amazon Inspector",
+                        "C":  "Amazon Macie",
+                        "D":  "AWS Config"
+                    },
+        "correctAnswer":  [
+                              "A"
+                          ],
+        "explanation":  "GuardDuty = threat detection by analysing CloudTrail / VPC flow / DNS. Inspector = scans EC2/ECR/Lambda for vulnerabilities. Macie = sensitive data in S3."
+    },
+    {
+        "id":  34,
+        "question":  "Which AWS service automatically discovers and classifies sensitive data (such as PII) in Amazon S3?",
+        "options":  {
+                        "A":  "Amazon GuardDuty",
+                        "B":  "Amazon Inspector",
+                        "C":  "Amazon Macie",
+                        "D":  "AWS Trusted Advisor"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Macie = sensitive data discovery in S3 (PII like names, addresses, credit cards). GuardDuty = threats. Inspector = vulnerabilities. Trusted Advisor = recommendations."
+    },
+    {
+        "id":  35,
+        "question":  "Which AWS service scans Amazon EC2 instances and container images for SOFTWARE VULNERABILITIES?",
+        "options":  {
+                        "A":  "Amazon GuardDuty",
+                        "B":  "Amazon Inspector",
+                        "C":  "Amazon Macie",
+                        "D":  "AWS Shield"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Inspector = vulnerability scanning of EC2, ECR images, Lambda functions. GuardDuty = threat detection (different - looks at activity logs)."
+    },
+    {
+        "id":  36,
+        "question":  "Which AWS service is the native option for declarative Infrastructure as Code (IaC) using JSON or YAML?",
+        "options":  {
+                        "A":  "AWS CodeDeploy",
+                        "B":  "AWS CloudFormation",
+                        "C":  "Amazon EC2",
+                        "D":  "AWS CDK"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "CloudFormation = native AWS declarative IaC in JSON or YAML. CDK = code (TypeScript/Python/...) that compiles to CloudFormation. CodeDeploy = deploys application code."
+    },
+    {
+        "id":  37,
+        "question":  "Which AWS connectivity option provides a DEDICATED PRIVATE network connection from on-premises to AWS, NOT over the public internet?",
+        "options":  {
+                        "A":  "AWS Site-to-Site VPN",
+                        "B":  "AWS Direct Connect",
+                        "C":  "Public internet",
+                        "D":  "AWS Client VPN"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Direct Connect = dedicated private circuit, NOT over the internet. VPN = encrypted IPsec OVER the public internet."
+    },
+    {
+        "id":  38,
+        "question":  "Which AWS connectivity option uses an ENCRYPTED IPSEC TUNNEL OVER the public internet?",
+        "options":  {
+                        "A":  "AWS Direct Connect",
+                        "B":  "AWS Site-to-Site VPN",
+                        "C":  "Amazon CloudFront",
+                        "D":  "AWS PrivateLink"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Site-to-Site VPN = IPsec encrypted tunnel over the internet. Direct Connect = dedicated private circuit (not internet). PrivateLink = expose AWS services to your VPC privately."
+    },
+    {
+        "id":  39,
+        "question":  "What is an AWS Region?",
+        "options":  {
+                        "A":  "A single datacenter",
+                        "B":  "A geographic area containing multiple Availability Zones",
+                        "C":  "An edge location for CloudFront",
+                        "D":  "An IAM permissions boundary"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Region = geographic area (e.g. us-east-1) containing 2 or more - typically 3+ - Availability Zones. AZs = physically separate datacenters within a Region."
+    },
+    {
+        "id":  40,
+        "question":  "What is an Availability Zone (AZ)?",
+        "options":  {
+                        "A":  "An AWS Region",
+                        "B":  "A physical datacenter or group of datacenters within a Region with independent power, network, and cooling",
+                        "C":  "An edge location",
+                        "D":  "A virtual network"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "AZs = one or more physically separate datacenters in a Region with independent infrastructure. Apps can deploy across AZs for high availability."
+    },
+    {
+        "id":  41,
+        "question":  "What is an AWS Edge Location?",
+        "options":  {
+                        "A":  "An AWS Region",
+                        "B":  "An Availability Zone",
+                        "C":  "A globally distributed PoP used by Amazon CloudFront and Amazon Route 53",
+                        "D":  "An EC2 instance type"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Edge locations = global PoPs (400+) for CloudFront caching and Route 53 DNS. Distinct from Regions and AZs."
+    },
+    {
+        "id":  42,
+        "question":  "Which factor is LEAST relevant when choosing an AWS Region?",
+        "options":  {
+                        "A":  "Latency to your users",
+                        "B":  "Data residency / sovereignty laws",
+                        "C":  "The colour of the AWS Region\u0027s logo",
+                        "D":  "Service availability and pricing in the Region"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Choose Regions based on latency, residency, available services, and price. Logos are not a selection criterion."
+    },
+    {
+        "id":  43,
+        "question":  "An organisation wants to run AWS services on-premises in their own datacenter for low-latency or compliance reasons. Which AWS option fits?",
+        "options":  {
+                        "A":  "AWS Direct Connect",
+                        "B":  "AWS Outposts",
+                        "C":  "AWS Local Zones",
+                        "D":  "AWS Wavelength"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Outposts = AWS hardware in YOUR datacenter (hybrid). Direct Connect = network link. Local Zones = AWS extension to specific metros. Wavelength = 5G mobile edge."
+    },
+    {
+        "id":  44,
+        "question":  "Which AWS compute service provides full operating system control via virtual machines (IaaS)?",
+        "options":  {
+                        "A":  "AWS Lambda",
+                        "B":  "AWS Fargate",
+                        "C":  "Amazon EC2",
+                        "D":  "AWS Elastic Beanstalk"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "EC2 = virtual machines, full OS control (IaaS). Lambda/Fargate = serverless. Beanstalk = PaaS."
+    },
+    {
+        "id":  45,
+        "question":  "Which AWS service is BEST for running event-driven code without managing servers (serverless functions)?",
+        "options":  {
+                        "A":  "Amazon EC2",
+                        "B":  "AWS Fargate",
+                        "C":  "AWS Lambda",
+                        "D":  "Amazon Lightsail"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Lambda = serverless event-driven functions. 15-min max runtime. Pay per invocation + duration. Fargate = serverless containers (different)."
+    },
+    {
+        "id":  46,
+        "question":  "What is the maximum execution duration of an AWS Lambda function?",
+        "options":  {
+                        "A":  "1 minute",
+                        "B":  "5 minutes",
+                        "C":  "15 minutes",
+                        "D":  "1 hour"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Lambda max execution = 15 minutes. For longer-running tasks, use Step Functions, Fargate, ECS, or EC2."
+    },
+    {
+        "id":  47,
+        "question":  "Which AWS service provides MANAGED Kubernetes orchestration?",
+        "options":  {
+                        "A":  "Amazon ECS",
+                        "B":  "Amazon EKS",
+                        "C":  "AWS Fargate",
+                        "D":  "Amazon Lightsail"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "EKS = Elastic Kubernetes Service (managed K8s). ECS = AWS\u0027s own container orchestrator (not K8s). Fargate = serverless compute that works with both ECS + EKS."
+    },
+    {
+        "id":  48,
+        "question":  "Which AWS service runs containers WITHOUT requiring you to manage the underlying EC2 instances?",
+        "options":  {
+                        "A":  "Amazon EC2",
+                        "B":  "AWS Fargate",
+                        "C":  "Amazon Lightsail",
+                        "D":  "Amazon EBS"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Fargate = serverless containers, no EC2 to manage. Works with both ECS and EKS. EC2 requires you to manage the instances."
+    },
+    {
+        "id":  49,
+        "question":  "A small business wants a simple VPS with predictable monthly pricing for a basic website. Which AWS service fits BEST?",
+        "options":  {
+                        "A":  "Amazon EC2 with Reserved Instances",
+                        "B":  "Amazon Lightsail",
+                        "C":  "AWS Lambda",
+                        "D":  "Amazon EKS"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Lightsail = simple VPS, predictable monthly pricing, easy setup. Designed for small projects. EC2 RIs are more complex; Lambda doesn\u0027t host websites directly; EKS is overkill."
+    },
+    {
+        "id":  50,
+        "question":  "Which AWS service is a PaaS-style platform where you upload application code and AWS handles capacity provisioning, load balancing, auto-scaling, and health monitoring?",
+        "options":  {
+                        "A":  "Amazon EC2",
+                        "B":  "AWS Lambda",
+                        "C":  "AWS Elastic Beanstalk",
+                        "D":  "AWS Fargate"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Elastic Beanstalk = PaaS for web apps. You upload code (Python, Node, Java, .NET, Ruby, etc.), AWS handles the rest. EC2 = IaaS. Lambda = functions. Fargate = containers."
+    },
+    {
+        "id":  51,
+        "question":  "Which AWS feature automatically adds or removes EC2 capacity based on demand?",
+        "options":  {
+                        "A":  "AWS Lambda",
+                        "B":  "EC2 Auto Scaling",
+                        "C":  "Amazon CloudFront",
+                        "D":  "AWS Trusted Advisor"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "EC2 Auto Scaling = automatically scales the number of EC2 instances. Used with launch templates and scaling policies."
+    },
+    {
+        "id":  52,
+        "question":  "Which AWS load balancer operates at LAYER 7 (HTTP/HTTPS) with host- and path-based routing?",
+        "options":  {
+                        "A":  "Network Load Balancer",
+                        "B":  "Application Load Balancer",
+                        "C":  "Gateway Load Balancer",
+                        "D":  "Classic Load Balancer (legacy)"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "ALB = layer 7 (HTTP/HTTPS), host/path routing. NLB = layer 4 (TCP/UDP), ultra-high performance, static IPs. GWLB = for third-party security appliances."
+    },
+    {
+        "id":  53,
+        "question":  "Which AWS load balancer operates at LAYER 4 (TCP/UDP) with the ability to handle millions of requests per second and provides static IPs?",
+        "options":  {
+                        "A":  "Application Load Balancer",
+                        "B":  "Network Load Balancer",
+                        "C":  "Gateway Load Balancer",
+                        "D":  "Classic Load Balancer (legacy)"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "NLB = layer 4 TCP/UDP, ultra-high performance, static IPs per AZ. ALB = layer 7."
+    },
+    {
+        "id":  54,
+        "question":  "If you STOP an Amazon EC2 instance (rather than terminate), which is TRUE?",
+        "options":  {
+                        "A":  "All EBS volumes are deleted",
+                        "B":  "You stop paying for compute, but EBS storage continues to bill",
+                        "C":  "You stop paying for everything",
+                        "D":  "The instance cannot be started again"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "STOPPED EC2 = compute paused (no compute bill), but attached EBS volumes still bill. To stop ALL charges, TERMINATE (which deletes most resources)."
+    },
+    {
+        "id":  55,
+        "question":  "A team needs to run a stateless background job that takes ~2 minutes and is triggered by uploads to S3. Which is the BEST option?",
+        "options":  {
+                        "A":  "Always-on Amazon EC2 instance",
+                        "B":  "Amazon Lightsail",
+                        "C":  "AWS Lambda triggered by S3 event",
+                        "D":  "Amazon EKS cluster"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Lambda + S3 event trigger is ideal: event-driven, serverless, pays only for invocation+duration, well under 15-min limit. Always-on EC2 is wasteful; Lightsail/EKS overkill."
+    },
+    {
+        "id":  56,
+        "question":  "Which AWS service is a managed RELATIONAL database supporting MySQL, PostgreSQL, MariaDB, Oracle, and SQL Server?",
+        "options":  {
+                        "A":  "Amazon DynamoDB",
+                        "B":  "Amazon RDS",
+                        "C":  "Amazon ElastiCache",
+                        "D":  "Amazon Redshift"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "RDS = managed relational DB. DynamoDB = NoSQL. ElastiCache = in-memory cache. Redshift = data warehouse."
+    },
+    {
+        "id":  57,
+        "question":  "Which AWS-built database engine is MySQL- and PostgreSQL-compatible and ~5x faster than standard MySQL?",
+        "options":  {
+                        "A":  "Amazon DynamoDB",
+                        "B":  "Amazon Aurora",
+                        "C":  "Amazon Redshift",
+                        "D":  "Amazon Neptune"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Aurora = AWS-built MySQL/PostgreSQL-compatible, 5x faster than MySQL, distributed across AZs."
+    },
+    {
+        "id":  58,
+        "question":  "Which AWS service is a SERVERLESS NoSQL key-value and document database with single-digit-millisecond latency?",
+        "options":  {
+                        "A":  "Amazon RDS",
+                        "B":  "Amazon Aurora",
+                        "C":  "Amazon DynamoDB",
+                        "D":  "Amazon Redshift"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "DynamoDB = serverless NoSQL key-value/document. RDS/Aurora = relational. Redshift = data warehouse for analytics."
+    },
+    {
+        "id":  59,
+        "question":  "Which AWS service is a petabyte-scale data warehouse for OLAP analytics?",
+        "options":  {
+                        "A":  "Amazon RDS",
+                        "B":  "Amazon DynamoDB",
+                        "C":  "Amazon Redshift",
+                        "D":  "Amazon Neptune"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Redshift = data warehouse for analytics, columnar, PB scale. RDS/DynamoDB = transactional (OLTP). Neptune = graph DB."
+    },
+    {
+        "id":  60,
+        "question":  "Which AWS database service is a graph database, suitable for fraud detection, social networks, and recommendation engines?",
+        "options":  {
+                        "A":  "Amazon DynamoDB",
+                        "B":  "Amazon Neptune",
+                        "C":  "Amazon DocumentDB",
+                        "D":  "Amazon Aurora"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Neptune = managed graph DB. DocumentDB = MongoDB-compatible (document). DynamoDB = key-value/document NoSQL. Aurora = relational."
+    },
+    {
+        "id":  61,
+        "question":  "Which AWS service is an in-memory data store/cache supporting Redis or Memcached?",
+        "options":  {
+                        "A":  "Amazon ElastiCache",
+                        "B":  "Amazon DynamoDB",
+                        "C":  "Amazon RDS",
+                        "D":  "Amazon Aurora"
+                    },
+        "correctAnswer":  [
+                              "A"
+                          ],
+        "explanation":  "ElastiCache = managed Redis or Memcached, sub-millisecond access for caching."
+    },
+    {
+        "id":  62,
+        "question":  "Which Amazon S3 storage class is the BEST cost choice for data accessed less than once a year, where retrieval can take 12+ hours?",
+        "options":  {
+                        "A":  "S3 Standard",
+                        "B":  "S3 Intelligent-Tiering",
+                        "C":  "S3 Glacier Flexible Retrieval",
+                        "D":  "S3 Glacier Deep Archive"
+                    },
+        "correctAnswer":  [
+                              "D"
+                          ],
+        "explanation":  "Deep Archive = cheapest, 12+ hour retrieval, ?180-day retention. For long-term archival when occasional retrieval delay is acceptable."
+    },
+    {
+        "id":  63,
+        "question":  "Which S3 storage class is BEST for archived data that needs to be retrieved in MILLISECONDS when occasionally accessed?",
+        "options":  {
+                        "A":  "S3 Glacier Deep Archive",
+                        "B":  "S3 Glacier Flexible Retrieval",
+                        "C":  "S3 Glacier Instant Retrieval",
+                        "D":  "S3 Standard-IA"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Glacier Instant Retrieval = archive with millisecond access. Glacier Flexible = mins-hours retrieval. Common trap - don\u0027t pick Standard-IA for ARCHIVE."
+    },
+    {
+        "id":  64,
+        "question":  "Which S3 storage class AUTOMATICALLY moves data between access tiers based on usage patterns, with no retrieval fees for tier changes?",
+        "options":  {
+                        "A":  "S3 Standard",
+                        "B":  "S3 Intelligent-Tiering",
+                        "C":  "S3 Glacier Flexible Retrieval",
+                        "D":  "S3 One Zone-IA"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Intelligent-Tiering = auto-moves between Frequent/Infrequent/Archive Instant/Archive based on access. No retrieval fee for tier changes (small monitoring fee). Use when access pattern is unknown."
+    },
+    {
+        "id":  65,
+        "question":  "Which AWS storage service provides BLOCK STORAGE volumes that attach to a single EC2 instance like a disk?",
+        "options":  {
+                        "A":  "Amazon S3",
+                        "B":  "Amazon EBS",
+                        "C":  "Amazon EFS",
+                        "D":  "Amazon FSx"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "EBS = block storage, attached to one EC2 (like a disk). S3 = object storage. EFS = file storage (NFS, multi-attach)."
+    },
+    {
+        "id":  66,
+        "question":  "A team needs a file system that can be MOUNTED CONCURRENTLY by many EC2 Linux instances across multiple AZs. Which service?",
+        "options":  {
+                        "A":  "Amazon EBS",
+                        "B":  "Amazon EFS",
+                        "C":  "Amazon S3",
+                        "D":  "Amazon FSx for Windows File Server"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "EFS = managed NFS, multi-AZ, concurrent multi-instance access. EBS attaches to ONE instance (with rare exceptions). FSx for Windows = SMB for Windows."
+    },
+    {
+        "id":  67,
+        "question":  "Which AWS service provides a managed Windows-native SMB file share?",
+        "options":  {
+                        "A":  "Amazon EFS",
+                        "B":  "Amazon FSx for Windows File Server",
+                        "C":  "Amazon S3",
+                        "D":  "Amazon EBS"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "FSx for Windows File Server = managed Windows SMB share. EFS = NFS for Linux. S3 = object storage."
+    },
+    {
+        "id":  68,
+        "question":  "Which AWS Snow Family member is designed for the smallest data transfer (8 TB) and edge computing use cases?",
+        "options":  {
+                        "A":  "AWS Snowmobile",
+                        "B":  "AWS Snowball Edge",
+                        "C":  "AWS Snowcone",
+                        "D":  "AWS Storage Gateway"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Snowcone = smallest (8 TB), portable, edge compute + transfer. Snowball Edge ~80 TB. Snowmobile = 100 PB truck (being deprecated)."
+    },
+    {
+        "id":  69,
+        "question":  "Which AWS service connects an on-premises environment to AWS storage (S3, FSx, EBS, Backup) for hybrid workflows?",
+        "options":  {
+                        "A":  "AWS Snowball",
+                        "B":  "AWS Storage Gateway",
+                        "C":  "AWS Direct Connect",
+                        "D":  "AWS Outposts"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Storage Gateway = hybrid (File/Volume/Tape Gateway types) connecting on-prem to AWS storage. Snow = offline transfer. DC = network. Outposts = AWS hardware on-prem."
+    },
+    {
+        "id":  70,
+        "question":  "Which AWS service centralises backup configuration across many AWS services (RDS, EBS, EFS, DynamoDB, etc.)?",
+        "options":  {
+                        "A":  "AWS Backup",
+                        "B":  "AWS Snowball",
+                        "C":  "Amazon S3 Glacier",
+                        "D":  "AWS DataSync"
+                    },
+        "correctAnswer":  [
+                              "A"
+                          ],
+        "explanation":  "AWS Backup = centralised backup management across many AWS services. DataSync = online data transfer. S3 Glacier = a storage class. Snowball = offline."
+    },
+    {
+        "id":  71,
+        "question":  "What is an Amazon VPC?",
+        "options":  {
+                        "A":  "A managed Kubernetes service",
+                        "B":  "Your isolated virtual network in AWS",
+                        "C":  "A backup service",
+                        "D":  "A type of EC2 instance"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "VPC = Virtual Private Cloud, your isolated private network in AWS. Where you place EC2, RDS, etc."
+    },
+    {
+        "id":  72,
+        "question":  "Which AWS networking control is STATEFUL and applied at the EC2 instance / NIC level?",
+        "options":  {
+                        "A":  "Network ACL",
+                        "B":  "Security Group",
+                        "C":  "Route Table",
+                        "D":  "VPC Peering"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Security Group = stateful, instance-level. NACL = stateless, subnet-level. Route Table = controls routing within VPC. VPC Peering = VPC-to-VPC connection."
+    },
+    {
+        "id":  73,
+        "question":  "Which AWS networking control is STATELESS and applied at the SUBNET level?",
+        "options":  {
+                        "A":  "Security Group",
+                        "B":  "Network ACL",
+                        "C":  "Route Table",
+                        "D":  "Internet Gateway"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "NACL = stateless, subnet-level - must explicitly allow inbound + outbound. Security Group = stateful, instance-level."
+    },
+    {
+        "id":  74,
+        "question":  "Which AWS service is a managed DNS + domain registration + traffic-routing service?",
+        "options":  {
+                        "A":  "Amazon CloudFront",
+                        "B":  "Amazon Route 53",
+                        "C":  "AWS Direct Connect",
+                        "D":  "AWS Global Accelerator"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Route 53 = managed DNS + domain registration + health checks + routing policies. CloudFront = CDN. Global Accelerator = global L4 acceleration."
+    },
+    {
+        "id":  75,
+        "question":  "Which AWS service is a global CONTENT DELIVERY NETWORK (CDN) that caches content at edge locations close to users?",
+        "options":  {
+                        "A":  "Amazon Route 53",
+                        "B":  "Amazon CloudFront",
+                        "C":  "AWS Direct Connect",
+                        "D":  "Amazon S3"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "CloudFront = global CDN with 400+ edge locations. Caches HTTP/HTTPS content close to users for low latency. S3 = origin storage. Route 53 = DNS."
+    },
+    {
+        "id":  76,
+        "question":  "An online game needs ultra-low-latency UDP traffic routed via AWS\u0027s global network to the nearest healthy AWS Region. Which service?",
+        "options":  {
+                        "A":  "Amazon CloudFront",
+                        "B":  "AWS Global Accelerator",
+                        "C":  "Amazon Route 53",
+                        "D":  "AWS Direct Connect"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Global Accelerator = global L4 (TCP/UDP) acceleration via AWS\u0027s edge network. Two static anycast IPs. CloudFront = HTTP/HTTPS caching (different)."
+    },
+    {
+        "id":  77,
+        "question":  "Which AWS service is BEST for converting TEXT into NATURAL-SOUNDING SPEECH?",
+        "options":  {
+                        "A":  "Amazon Transcribe",
+                        "B":  "Amazon Polly",
+                        "C":  "Amazon Comprehend",
+                        "D":  "Amazon Translate"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Polly = text-to-speech (TTS). Transcribe = speech-to-text (opposite). Comprehend = NLP analysis. Translate = translation."
+    },
+    {
+        "id":  78,
+        "question":  "Which AWS service is BEST for converting AUDIO recordings of speech into TEXT?",
+        "options":  {
+                        "A":  "Amazon Polly",
+                        "B":  "Amazon Transcribe",
+                        "C":  "Amazon Lex",
+                        "D":  "Amazon Rekognition"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Transcribe = speech-to-text. Polly = text-to-speech (opposite). Lex = chatbots (powers Alexa). Rekognition = images/video."
+    },
+    {
+        "id":  79,
+        "question":  "Which AWS service is BEST for IMAGE and VIDEO analysis (object/face/scene detection)?",
+        "options":  {
+                        "A":  "Amazon Textract",
+                        "B":  "Amazon Rekognition",
+                        "C":  "Amazon Comprehend",
+                        "D":  "Amazon SageMaker"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Rekognition = images + video analysis. Textract = extract text + data from documents (different - docs, not natural images). SageMaker = build/train/deploy custom ML models."
+    },
+    {
+        "id":  80,
+        "question":  "Which AWS service provides MANAGED ACCESS to foundation models (such as Claude, Titan, Llama) for generative AI applications?",
+        "options":  {
+                        "A":  "Amazon SageMaker",
+                        "B":  "Amazon Bedrock",
+                        "C":  "Amazon Comprehend",
+                        "D":  "Amazon Lex"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Bedrock = managed foundation model service for GenAI. SageMaker = end-to-end ML platform (broader, build your own models). Comprehend = NLP. Lex = chatbots."
+    },
+    {
+        "id":  81,
+        "question":  "Which AWS pricing model offers the LARGEST discount (up to ~90%) but allows AWS to reclaim the capacity with a 2-minute warning?",
+        "options":  {
+                        "A":  "On-Demand",
+                        "B":  "Reserved Instances",
+                        "C":  "Savings Plans",
+                        "D":  "Spot Instances"
+                    },
+        "correctAnswer":  [
+                              "D"
+                          ],
+        "explanation":  "Spot = up to ~90% off, AWS can reclaim with 2-min notice. For fault-tolerant batch / big data / CI workloads. NEVER for prod-critical that can\u0027t pause."
+    },
+    {
+        "id":  82,
+        "question":  "Which AWS pricing model is BEST for a workload running 24/7 for 3 years with predictable usage?",
+        "options":  {
+                        "A":  "On-Demand",
+                        "B":  "Spot Instances",
+                        "C":  "Reserved Instances or Savings Plans (3-year commit)",
+                        "D":  "Dedicated Hosts only"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Steady predictable workloads ? 1- or 3-year Reserved Instances or Savings Plans. Up to ~72% off On-Demand. Spot is too volatile; On-Demand is most expensive."
+    },
+    {
+        "id":  83,
+        "question":  "Which AWS pricing model provides the MOST FLEXIBILITY for committing to a consistent compute spend across instance families, regions, and operating systems?",
+        "options":  {
+                        "A":  "Standard Reserved Instances",
+                        "B":  "Compute Savings Plans",
+                        "C":  "Spot Instances",
+                        "D":  "Dedicated Hosts"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Compute Savings Plans = most flexible - applies across EC2, Fargate, Lambda, any region/family/OS. Standard RIs are locked to specific instance type."
+    },
+    {
+        "id":  84,
+        "question":  "Which AWS pricing option uses PHYSICAL SERVERS dedicated entirely to one customer, often used for BYOL software licensing or strict compliance requirements?",
+        "options":  {
+                        "A":  "On-Demand",
+                        "B":  "Reserved Instances",
+                        "C":  "Spot Instances",
+                        "D":  "Dedicated Hosts"
+                    },
+        "correctAnswer":  [
+                              "D"
+                          ],
+        "explanation":  "Dedicated Hosts = entire physical server for one customer. Used for BYOL (Windows/SQL/Oracle) or compliance requiring physical isolation."
+    },
+    {
+        "id":  85,
+        "question":  "Which AWS service or feature lets you START USING AWS WITHOUT INCURRING CHARGES for many services for the first 12 months?",
+        "options":  {
+                        "A":  "AWS Reserved Instances",
+                        "B":  "AWS Free Tier",
+                        "C":  "AWS Spot",
+                        "D":  "AWS Trusted Advisor"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "AWS Free Tier includes (1) 12-months free for many services, (2) always-free for some, (3) trials. After 12 months or beyond limits, charges apply."
+    },
+    {
+        "id":  86,
+        "question":  "Which AWS tool helps ESTIMATE the cost of an architecture BEFORE deploying it?",
+        "options":  {
+                        "A":  "AWS Cost Explorer",
+                        "B":  "AWS Pricing Calculator",
+                        "C":  "AWS Budgets",
+                        "D":  "AWS Cost \u0026 Usage Report"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Pricing Calculator = estimate BEFORE building (calculator.aws). Cost Explorer = visualise + analyse AFTER deployment. Budgets = alerts. CUR = detailed billing data."
+    },
+    {
+        "id":  87,
+        "question":  "Which AWS tool lets you VISUALISE and FORECAST your AWS spending over time AFTER deployment?",
+        "options":  {
+                        "A":  "AWS Pricing Calculator",
+                        "B":  "AWS Cost Explorer",
+                        "C":  "AWS Marketplace",
+                        "D":  "AWS Snowball"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Cost Explorer = visualise actual + forecast spending. Pricing Calc = pre-deployment estimate."
+    },
+    {
+        "id":  88,
+        "question":  "Which AWS tool lets you set a SPENDING LIMIT and receive ALERTS when usage approaches that limit?",
+        "options":  {
+                        "A":  "AWS Cost Explorer",
+                        "B":  "AWS Budgets",
+                        "C":  "AWS Trusted Advisor",
+                        "D":  "AWS Pricing Calculator"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "AWS Budgets = custom budget + alerts (cost / usage / RI utilisation / Savings Plan utilisation). Cost Explorer = analyse, not alert. Trusted Advisor = best-practice recommendations."
+    },
+    {
+        "id":  89,
+        "question":  "Which AWS service lets a company manage MANY AWS accounts under one master payer, with consolidated billing and centralised policy enforcement?",
+        "options":  {
+                        "A":  "AWS IAM",
+                        "B":  "AWS Organizations",
+                        "C":  "AWS Control Tower",
+                        "D":  "AWS Marketplace"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "AWS Organizations = manage multiple accounts. Consolidated billing ? volume discounts. SCPs (Service Control Policies) = guardrails on member accounts. Control Tower = built ON TOP of Organizations to set up multi-account."
+    },
+    {
+        "id":  90,
+        "question":  "An organisation wants to break down its AWS bill by department. Which approach is MOST appropriate?",
+        "options":  {
+                        "A":  "Create separate AWS accounts for each department only",
+                        "B":  "Apply COST ALLOCATION TAGS (e.g. Department=Marketing) to resources and report by tag in Cost Explorer",
+                        "C":  "Disable resources for non-paying departments",
+                        "D":  "Use Reserved Instances"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Cost allocation tags + grouping in Cost Explorer is the simplest way to break down cost by dept/project/env. Multi-account is also valid but heavier."
+    },
+    {
+        "id":  91,
+        "question":  "Which AWS Support plan is included FREE with every AWS account?",
+        "options":  {
+                        "A":  "Developer",
+                        "B":  "Business",
+                        "C":  "Basic",
+                        "D":  "Enterprise"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Basic = free, included automatically. Documentation, whitepapers, re:Post, basic Trusted Advisor (7 core checks), 24x7 customer service for billing/account only."
+    },
+    {
+        "id":  92,
+        "question":  "Which feature is INCLUDED with the AWS Basic Support plan?",
+        "options":  {
+                        "A":  "24x7 phone access to Cloud Support Engineers",
+                        "B":  "A dedicated Technical Account Manager (TAM)",
+                        "C":  "Basic Trusted Advisor with 7 core security and service-limit checks",
+                        "D":  "Operations Reviews"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Basic includes basic Trusted Advisor (7 core checks). Phone support starts at Business. TAM (pool) at Enterprise On-Ramp; Dedicated TAM at Enterprise."
+    },
+    {
+        "id":  93,
+        "question":  "On the AWS Developer Support plan, support is provided primarily via:",
+        "options":  {
+                        "A":  "24x7 phone, email, and chat",
+                        "B":  "Email only, business hours, to Cloud Support Associates",
+                        "C":  "A Dedicated Technical Account Manager",
+                        "D":  "Concierge support team"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Developer = email-only, business hours, Cloud Support Associate. Phone/chat starts at Business. TAM-related features start higher."
+    },
+    {
+        "id":  94,
+        "question":  "Which AWS Support plan is the LOWEST TIER that includes 24x7 phone, email, and chat access to Cloud Support Engineers?",
+        "options":  {
+                        "A":  "Basic",
+                        "B":  "Developer",
+                        "C":  "Business",
+                        "D":  "Enterprise On-Ramp"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Business = lowest plan with 24x7 phone/email/chat. Production system down response \u003c 1h. Full Trusted Advisor checks. Third-party software support starts here."
+    },
+    {
+        "id":  95,
+        "question":  "Which AWS Support plan is the LOWEST TIER that includes support for THIRD-PARTY SOFTWARE running on AWS (such as common operating systems, popular databases, Microsoft AD)?",
+        "options":  {
+                        "A":  "Basic",
+                        "B":  "Developer",
+                        "C":  "Business",
+                        "D":  "Enterprise"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Business is the lowest tier offering third-party software support. Developer/Basic do not include this."
+    },
+    {
+        "id":  96,
+        "question":  "Which AWS Support plan is the ONLY tier that provides a DEDICATED Technical Account Manager (TAM)?",
+        "options":  {
+                        "A":  "Developer",
+                        "B":  "Business",
+                        "C":  "Enterprise On-Ramp",
+                        "D":  "Enterprise"
+                    },
+        "correctAnswer":  [
+                              "D"
+                          ],
+        "explanation":  "Enterprise = DEDICATED TAM. Enterprise On-Ramp = POOL of TAMs (not dedicated). Common trap."
+    },
+    {
+        "id":  97,
+        "question":  "Which AWS Support plan provides a 15-minute response time for business-critical systems being down?",
+        "options":  {
+                        "A":  "Developer",
+                        "B":  "Business",
+                        "C":  "Enterprise On-Ramp",
+                        "D":  "Enterprise"
+                    },
+        "correctAnswer":  [
+                              "D"
+                          ],
+        "explanation":  "Enterprise = 15-min response on business-critical down. Enterprise On-Ramp = 30 min. Business = 1 hour. Developer = 12 hours system-impaired."
+    },
+    {
+        "id":  98,
+        "question":  "AWS Trusted Advisor provides recommendations across how many categories?",
+        "options":  {
+                        "A":  "3",
+                        "B":  "4",
+                        "C":  "5",
+                        "D":  "6"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "Trusted Advisor categories = 5: cost optimization, performance, security, fault tolerance, service limits/quotas. Don\u0027t confuse with Well-Architected pillars (6)."
+    },
+    {
+        "id":  99,
+        "question":  "Which describes the AWS Partner Network (APN)?",
+        "options":  {
+                        "A":  "AWS-employed consultants only",
+                        "B":  "Two main types: Consulting Partners (deliver services) and Technology Partners (build software)",
+                        "C":  "AWS\u0027s official competitor program",
+                        "D":  "AWS Marketplace sellers only"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "APN = global program. Consulting Partners = professional services, MSPs. Technology Partners = ISVs building software on AWS. AWS ProServe = AWS-employed consultants (different - not APN)."
+    },
+    {
+        "id":  100,
+        "question":  "Which AWS resource is a COMMUNITY Q\u0026A site where AWS users and experts answer technical questions for free?",
+        "options":  {
+                        "A":  "AWS Marketplace",
+                        "B":  "AWS re:Post",
+                        "C":  "AWS Artifact",
+                        "D":  "AWS Trusted Advisor"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "AWS re:Post = community Q\u0026A (free). Marketplace = software catalog. Artifact = compliance reports. Trusted Advisor = recommendations."
+    },
+    {
+        "id":  101,
+        "question":  "An organisation is migrating an on-premises Oracle database to Amazon Aurora PostgreSQL. Which TWO AWS tools are typically used together for this heterogeneous migration? (Pick the BEST single answer.)",
+        "options":  {
+                        "A":  "Snowball + Glacier",
+                        "B":  "AWS DMS + AWS SCT",
+                        "C":  "AWS Backup + AWS Migration Hub",
+                        "D":  "AWS Lambda + AWS Step Functions"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "DMS migrates the DATA. SCT (Schema Conversion Tool) converts the SCHEMA between different DB engines. Both are needed for heterogeneous migrations like Oracle ? Aurora PostgreSQL."
+    },
+    {
+        "id":  102,
+        "question":  "Before migrating to AWS, a company wants to AUTOMATICALLY collect inventory of its on-premises servers (configuration, performance, dependencies) to plan the right AWS target. Which service?",
+        "options":  {
+                        "A":  "AWS Application Migration Service",
+                        "B":  "AWS Application Discovery Service",
+                        "C":  "AWS Config",
+                        "D":  "AWS Trusted Advisor"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Application Discovery Service collects on-prem inventory data BEFORE migration. Application Migration Service (MGN) actually moves the servers."
+    },
+    {
+        "id":  103,
+        "question":  "A company wants a FREE, FAST estimate of the cost of running their on-premises workloads in AWS, before committing to any migration. Which service?",
+        "options":  {
+                        "A":  "AWS Cost Explorer",
+                        "B":  "AWS Migration Evaluator",
+                        "C":  "AWS Pricing Calculator",
+                        "D":  "AWS Compute Optimizer"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Migration Evaluator (formerly TSO Logic) is free and gives a directional cost estimate based on collected on-prem data. Pricing Calculator is for AWS-architecture estimation, not on-prem assessment."
+    },
+    {
+        "id":  104,
+        "question":  "A company stores log files in Amazon S3 Standard. After 30 days they\u0027re rarely accessed; after 1 year they\u0027re never accessed but legally required for 7 years. The team wants this transition to happen AUTOMATICALLY. Which feature?",
+        "options":  {
+                        "A":  "S3 Intelligent-Tiering only",
+                        "B":  "S3 Lifecycle policy",
+                        "C":  "S3 Versioning",
+                        "D":  "S3 Cross-Region Replication"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Lifecycle policies = rules YOU define to transition objects between classes (e.g. Standard ? IA at 30d ? Glacier at 365d ? Deep Archive). Intelligent-Tiering is automatic but doesn\u0027t move to long-term archive without a tier configuration."
+    },
+    {
+        "id":  105,
+        "question":  "A company wants to centralise backups across Amazon EBS, RDS, EFS, DynamoDB, and FSx with a single backup plan and audit reports. Which service?",
+        "options":  {
+                        "A":  "AWS Storage Gateway",
+                        "B":  "AWS Backup",
+                        "C":  "Amazon S3 Glacier",
+                        "D":  "AWS DataSync"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "AWS Backup centralises backup management across MANY AWS services with one policy. Each service has its own snapshot tools but Backup is the central orchestrator + reporter."
+    },
+    {
+        "id":  106,
+        "question":  "A company needs to set up DISASTER RECOVERY for on-premises servers, with continuous replication to AWS and minute-scale failover. Which service?",
+        "options":  {
+                        "A":  "AWS Backup",
+                        "B":  "AWS Elastic Disaster Recovery (AWS DRS)",
+                        "C":  "Amazon S3 Cross-Region Replication",
+                        "D":  "AWS Snowball"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "AWS Elastic Disaster Recovery (DRS) continuously replicates source servers to a low-cost staging area in AWS for minute-scale failover. Backup = data backups, not full-server failover."
+    },
+    {
+        "id":  107,
+        "question":  "A team wants a SERVERLESS event bus that routes events from AWS services, SaaS apps, and custom apps to many targets (Lambda, Step Functions, SQS).",
+        "options":  {
+                        "A":  "Amazon SQS",
+                        "B":  "Amazon SNS",
+                        "C":  "Amazon EventBridge",
+                        "D":  "AWS Step Functions"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "EventBridge = serverless event bus with rules + filters + many SaaS integrations. SNS = pub/sub messaging. SQS = queue. Step Functions = orchestration."
+    },
+    {
+        "id":  108,
+        "question":  "An application needs to PUBLISH a message and have it FAN OUT to many subscribers (email, SMS, Lambda, SQS). Which service?",
+        "options":  {
+                        "A":  "Amazon SQS",
+                        "B":  "Amazon SNS",
+                        "C":  "AWS Lambda",
+                        "D":  "Amazon API Gateway"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "SNS = pub/sub messaging that fans out. SQS = queue (one message, one consumer). Often used together: SNS publishes to multiple SQS queues."
+    },
+    {
+        "id":  109,
+        "question":  "A team needs to DECOUPLE producer and consumer microservices using a managed message queue. Which service?",
+        "options":  {
+                        "A":  "Amazon EventBridge",
+                        "B":  "Amazon SQS",
+                        "C":  "AWS AppSync",
+                        "D":  "Amazon Connect"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "SQS = decoupling queue. Standard SQS is best-effort, FIFO is ordered. SNS = pub/sub (different pattern). EventBridge = event bus (different pattern)."
+    },
+    {
+        "id":  110,
+        "question":  "A team wants to ORCHESTRATE a multi-step workflow involving several Lambda functions and ECS tasks, with retries and visual state inspection. Which service?",
+        "options":  {
+                        "A":  "AWS Lambda alone",
+                        "B":  "AWS Step Functions",
+                        "C":  "Amazon SQS",
+                        "D":  "Amazon EventBridge"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Step Functions = visual workflow / state machine orchestrator. Coordinates Lambda + other services with retries, error handling, parallel branches. Lambda alone = single function execution."
+    },
+    {
+        "id":  111,
+        "question":  "A retail company wants to set up an AI-powered cloud CONTACT CENTRE for customer support. Which AWS service?",
+        "options":  {
+                        "A":  "Amazon Connect",
+                        "B":  "AWS Direct Connect",
+                        "C":  "Amazon SES",
+                        "D":  "Amazon Lex"
+                    },
+        "correctAnswer":  [
+                              "A"
+                          ],
+        "explanation":  "Amazon Connect = cloud-based contact centre service (voice/chat/AI routing). Don\u0027t confuse with AWS Direct Connect (the network circuit). Lex powers the chatbot inside Connect."
+    },
+    {
+        "id":  112,
+        "question":  "A company wants to provide its remote employees with managed CLOUD DESKTOPS (Windows or Linux) that they can access from any device. Which service?",
+        "options":  {
+                        "A":  "Amazon AppStream 2.0",
+                        "B":  "Amazon WorkSpaces",
+                        "C":  "Amazon EC2",
+                        "D":  "AWS Lambda"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "WorkSpaces = full managed cloud desktops. AppStream 2.0 = single-application streaming (different - gives users one app, not a full desktop). EC2 is unmanaged."
+    },
+    {
+        "id":  113,
+        "question":  "A team wants a managed service to build, deploy, and host a FULL-STACK web + mobile app on AWS, with built-in auth, API, storage, and hosting. Which service?",
+        "options":  {
+                        "A":  "AWS Amplify",
+                        "B":  "AWS AppSync only",
+                        "C":  "AWS Elastic Beanstalk",
+                        "D":  "Amazon EC2"
+                    },
+        "correctAnswer":  [
+                              "A"
+                          ],
+        "explanation":  "Amplify = full-stack app framework + hosting. AppSync = managed GraphQL API only. Beanstalk = web app PaaS but doesn\u0027t include the mobile/auth/storage primitives."
+    },
+    {
+        "id":  114,
+        "question":  "Which AWS service is the entry point for connecting IoT devices to AWS?",
+        "options":  {
+                        "A":  "AWS IoT Core",
+                        "B":  "AWS Lambda",
+                        "C":  "Amazon API Gateway",
+                        "D":  "AWS AppSync"
+                    },
+        "correctAnswer":  [
+                              "A"
+                          ],
+        "explanation":  "IoT Core = managed IoT device connectivity hub (MQTT, HTTPS). Routes device telemetry to other AWS services for processing. Other IoT services build on Core but most are out of scope for CLF-C02."
+    },
+    {
+        "id":  115,
+        "question":  "A team needs to expose an HTTP REST API in front of AWS Lambda functions, with throttling, caching, and authentication. Which service?",
+        "options":  {
+                        "A":  "Amazon CloudFront",
+                        "B":  "Amazon API Gateway",
+                        "C":  "Amazon Route 53",
+                        "D":  "AWS AppSync"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "API Gateway = managed REST/HTTP/WebSocket APIs. Often paired with Lambda. AppSync = GraphQL specifically. CloudFront = CDN. Route 53 = DNS."
+    },
+    {
+        "id":  116,
+        "question":  "A team wants FREE managed SSL/TLS certificates for their CloudFront distribution and Application Load Balancer, with auto-renewal. Which service?",
+        "options":  {
+                        "A":  "AWS KMS",
+                        "B":  "AWS Certificate Manager (ACM)",
+                        "C":  "AWS Secrets Manager",
+                        "D":  "AWS CloudHSM"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "ACM = free SSL/TLS certs for AWS services with auto-renewal. KMS = encryption keys. Secrets Manager = secrets storage. CloudHSM = dedicated HSM hardware."
+    },
+    {
+        "id":  117,
+        "question":  "A company is lifting Windows-based applications to Amazon EC2 and they need a MANAGED MICROSOFT ACTIVE DIRECTORY service to support these apps. Which service?",
+        "options":  {
+                        "A":  "AWS IAM",
+                        "B":  "AWS IAM Identity Center",
+                        "C":  "AWS Directory Service",
+                        "D":  "Amazon Cognito"
+                    },
+        "correctAnswer":  [
+                              "C"
+                          ],
+        "explanation":  "AWS Directory Service offers Managed Microsoft AD (and Simple AD, AD Connector). For traditional AD-style workloads. IAM = AWS resource access; Identity Center = workforce SSO; Cognito = customer-facing identity."
+    },
+    {
+        "id":  118,
+        "question":  "Amazon GuardDuty has flagged suspicious activity. The security team wants to INVESTIGATE the finding by visualising activity and root-causing it. Which service?",
+        "options":  {
+                        "A":  "Amazon Inspector",
+                        "B":  "Amazon Detective",
+                        "C":  "AWS Trusted Advisor",
+                        "D":  "Amazon Macie"
+                    },
+        "correctAnswer":  [
+                              "B"
+                          ],
+        "explanation":  "Detective = investigate findings (often from GuardDuty). It builds activity visualisations to root-cause. Inspector = vuln scanning. Macie = sensitive data discovery in S3."
+    },
+    {
+        "id":  119,
+        "question":  "An AWS Organization administrator wants to (a) share VPC subnets across accounts in the org, AND (b) centrally manage AWS WAF, Shield Advanced, and DNS Firewall rules across all member accounts. Which TWO services BEST fit these two needs respectively?",
+        "options":  {
+                        "A":  "AWS RAM (resource sharing) + AWS Firewall Manager (centralised firewall mgmt)",
+                        "B":  "AWS WAF only + Shield Advanced only",
+                        "C":  "Amazon Macie + GuardDuty",
+                        "D":  "AWS Config + AWS CloudTrail"
+                    },
+        "correctAnswer":  [
+                              "A"
+                          ],
+        "explanation":  "AWS Resource Access Manager (RAM) shares resources (subnets, transit gateways, etc.) across accounts. AWS Firewall Manager centrally manages WAF/Shield/Network Firewall/DNS Firewall rules across an Organization\u0027s accounts."
+    },
+    {
+        "id":  120,
+        "question":  "Which combination of AWS resources is BEST for an enterprise team that wants ML-based right-sizing recommendations, a curated catalog of approved internal services, central account governance, and an official place to find AWS-published best-practice patterns? (Pick the answer that matches each in order.)",
+        "options":  {
+                        "A":  "Compute Optimizer + Service Catalog + Control Tower + AWS Prescriptive Guidance",
+                        "B":  "Trusted Advisor + Marketplace + IAM + Knowledge Center",
+                        "C":  "Cost Explorer + License Manager + Organizations + re:Post",
+                        "D":  "Inspector + Service Quotas + IAM Identity Center + Health Dashboard"
+                    },
+        "correctAnswer":  [
+                              "A"
+                          ],
+        "explanation":  "Compute Optimizer = ML right-sizing. Service Catalog = curated approved-products catalog. Control Tower = multi-account setup + governance. AWS Prescriptive Guidance = AWS-published best-practice patterns library."
+    }
+]
